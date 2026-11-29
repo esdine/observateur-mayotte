@@ -1,5 +1,12 @@
 # Genere par outils/maj_marches.py - source BOAMP (open data, licence ouverte)
 avis:
+  - objet: "Accord Cadre aménagement et équipement de salles de réunion en infrastructures et systèmes de visioconférence professionnels"
+    acheteur: "Ville de Mamoudzou (976)"
+    type: "Services"
+    famille: "Marchés européens"
+    parution: "29 novembre 2026"
+    limite: "13 janvier 2027"
+    lien: "https://www.boamp.fr/pages/avis/?q=idweb:26-115219"
   - objet: "Réfection des voiries communales et des ouvrages d'eaux pluviales de la commune de Bouéni suite au cyclone Chido Lot n°3 : Remise en état…"
     acheteur: "Ville de Bouéni (976)"
     type: "Travaux"
@@ -35,10 +42,3 @@ avis:
     parution: "27 novembre 2026"
     limite: "18 décembre 2026"
     lien: "https://www.boamp.fr/pages/avis/?q=idweb:26-114819"
-  - objet: "Travaux de réhabilitation du satellite de restauration du collège de SADA"
-    acheteur: "Rectorat de Mayotte"
-    type: "Travaux"
-    famille: "Marchés entre 90 k€ et seuils européens"
-    parution: "27 novembre 2026"
-    limite: "18 décembre 2026"
-    lien: "https://www.boamp.fr/pages/avis/?q=idweb:26-115123"
