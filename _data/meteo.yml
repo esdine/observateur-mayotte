@@ -1,8 +1,8 @@
 # Genere par outils/maj_meteo.py - source Open-Meteo (donnees reelles)
-date_affichee: "Dimanche 29 novembre 2026"
-tmin: 25
-tmax: 29
-ciel: "Bruine dense"
-vent_kmh: 18
+date_affichee: "Lundi 30 novembre 2026"
+tmin: 26
+tmax: 30
+ciel: "Couvert"
+vent_kmh: 14
 temp_mer: 30
-maj: "2026-11-29T13:58+0300"
+maj: "2026-11-30T15:18+0300"
