@@ -1,8 +1,8 @@
 # Genere par outils/maj_meteo.py - source Open-Meteo (donnees reelles)
-date_affichee: "Lundi 30 novembre 2026"
-tmin: 26
-tmax: 30
+date_affichee: "Mardi 1ᵉʳ décembre 2026"
+tmin: 25
+tmax: 32
 ciel: "Couvert"
-vent_kmh: 14
+vent_kmh: 10
 temp_mer: 30
-maj: "2026-11-30T15:18+0300"
+maj: "2026-12-01T22:54+0300"
