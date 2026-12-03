@@ -1,5 +1,12 @@
 # Genere par outils/maj_marches.py - source BOAMP (open data, licence ouverte)
 avis:
+  - objet: "Nettoyage courant et désinfection des locaux, des sanitaires, du mobilier, des équipements et des vitrages au sein du Collège de Dembéni"
+    acheteur: "Collège de Dembéni"
+    type: "Services"
+    famille: "Marchés européens"
+    parution: "2 décembre 2026"
+    limite: "4 janvier 2027"
+    lien: "https://www.boamp.fr/pages/avis/?q=idweb:26-116253"
   - objet: "Mission de maîtrise d'œuvre pour les opérations  d'investissement portant sur les réseaux et ouvrages d'eaux  pluviales urbaines du terri…"
     acheteur: "Communauté d'Agglomération de Dembéni-Mamoudzou (976)"
     type: "Services"
@@ -35,10 +42,3 @@ avis:
     parution: "29 novembre 2026"
     limite: "13 janvier 2027"
     lien: "https://www.boamp.fr/pages/avis/?q=idweb:26-115219"
-  - objet: "Réfection des voiries communales et des ouvrages d'eaux pluviales de la commune de Bouéni suite au cyclone Chido Lot n°3 : Remise en état…"
-    acheteur: "Ville de Bouéni (976)"
-    type: "Travaux"
-    famille: "Marchés entre 90 k€ et seuils européens"
-    parution: "27 novembre 2026"
-    limite: "11 décembre 2026"
-    lien: "https://www.boamp.fr/pages/avis/?q=idweb:26-115161"
