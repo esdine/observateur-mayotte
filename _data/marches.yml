@@ -1,5 +1,12 @@
 # Genere par outils/maj_marches.py - source BOAMP (open data, licence ouverte)
 avis:
+  - objet: "Maintenance climatisation CBC"
+    acheteur: "CCI DE REGION DES ILES DE GUADELOUPE"
+    type: "Services"
+    famille: "Marchés européens"
+    parution: "5 décembre 2026"
+    limite: "18 décembre 2026"
+    lien: "https://www.boamp.fr/pages/avis/?q=idweb:26-117453"
   - objet: "Accord-cadre de fournitures, livraison, distribution de plats uniques froids au Collège de SADA"
     acheteur: "Collège de SADA"
     type: "Fournitures"
@@ -35,9 +42,3 @@ avis:
     parution: "3 décembre 2026"
     limite: "24 décembre 2026"
     lien: "https://www.boamp.fr/pages/avis/?q=idweb:26-117040"
-  - objet: "Marché de prestations de tuyauterie, chaudronnerie, serrurerie industrielle, structure métallique / charpente et moyens de levage pour le…"
-    acheteur: "EDM Électricité de Mayotte"
-    type: "Travaux"
-    famille: "Marchés européens"
-    parution: "3 décembre 2026"
-    lien: "https://www.boamp.fr/pages/avis/?q=idweb:26-116538"
