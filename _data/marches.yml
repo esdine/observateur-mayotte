@@ -1,5 +1,12 @@
 # Genere par outils/maj_marches.py - source BOAMP (open data, licence ouverte)
 avis:
+  - objet: "ACQUISITION ET LIVRAISON DE FOURNITURES DE BUREAU POUR LES AGENTS DE LA COMMUNAUTÉ DE COMMUNES DE PETITE TERRE"
+    acheteur: "Communauté de Communes de Petite Terre (976)"
+    type: "Fournitures"
+    famille: "Marchés entre 90 k€ et seuils européens"
+    parution: "7 décembre 2026"
+    limite: "15 janvier 2027"
+    lien: "https://www.boamp.fr/pages/avis/?q=idweb:26-117966"
   - objet: "Maintenance climatisation CBC"
     acheteur: "CCI DE REGION DES ILES DE GUADELOUPE"
     type: "Services"
@@ -35,10 +42,3 @@ avis:
     parution: "4 décembre 2026"
     limite: "21 décembre 2026"
     lien: "https://www.boamp.fr/pages/avis/?q=idweb:26-117706"
-  - objet: "Travaux de bureau Service Médecine – Zone 1 du Centre Hospitalier de Mayotte - Lot 9 Charpente-Couverture"
-    acheteur: "CENTRE HOSPITALIER DE MAYOTTE"
-    type: "Travaux"
-    famille: "Marchés entre 90 k€ et seuils européens"
-    parution: "3 décembre 2026"
-    limite: "24 décembre 2026"
-    lien: "https://www.boamp.fr/pages/avis/?q=idweb:26-117040"
