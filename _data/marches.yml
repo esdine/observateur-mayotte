@@ -1,5 +1,12 @@
 # Genere par outils/maj_marches.py - source BOAMP (open data, licence ouverte)
 avis:
+  - objet: "Construction du siège social de la CADEMA"
+    acheteur: "Communauté d'Agglomération de Dembéni-Mamoudzou (976)"
+    type: "Travaux"
+    famille: "Marchés européens"
+    parution: "11 décembre 2026"
+    limite: "29 janvier 2027"
+    lien: "https://www.boamp.fr/pages/avis/?q=idweb:26-119519"
   - objet: "Marché de maîtrise d'œuvre pour l'aménagement des espaces publics, du secteur la Geôle dans le cadre du Nouveau Programme de Renouvelleme…"
     acheteur: "Ville de Mamoudzou (976)"
     type: "Services"
@@ -35,10 +42,3 @@ avis:
     parution: "10 décembre 2026"
     limite: "15 janvier 2027"
     lien: "https://www.boamp.fr/pages/avis/?q=idweb:26-119527"
-  - objet: "Accord-cadre relatif à la réalisation des Travaux d’Installation de courant faible dans les locaux du Centre Hospitalier de Mayotte"
-    acheteur: "CENTRE HOSPITALIER DE MAYOTTE"
-    type: "Travaux"
-    famille: "Marchés entre 90 k€ et seuils européens"
-    parution: "9 décembre 2026"
-    limite: "11 janvier 2027"
-    lien: "https://www.boamp.fr/pages/avis/?q=idweb:26-118894"
