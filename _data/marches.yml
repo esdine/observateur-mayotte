@@ -1,5 +1,12 @@
 # Genere par outils/maj_marches.py - source BOAMP (open data, licence ouverte)
 avis:
+  - objet: "Prestations maintenance des installations techniques d’assainissement du CHM"
+    acheteur: "CENTRE HOSPITALIER DE MAYOTTE"
+    type: "Services"
+    famille: "Marchés européens"
+    parution: "13 décembre 2026"
+    limite: "15 décembre 2026"
+    lien: "https://www.boamp.fr/pages/avis/?q=idweb:26-119803"
   - objet: "Construction du siège social de la CADEMA"
     acheteur: "Communauté d'Agglomération de Dembéni-Mamoudzou (976)"
     type: "Travaux"
@@ -35,10 +42,3 @@ avis:
     parution: "10 décembre 2026"
     limite: "22 janvier 2027"
     lien: "https://www.boamp.fr/pages/avis/?q=idweb:26-119386"
-  - objet: "remise en état de la nouvelle caserne de Pamandzi suite au passage du cyclone chido"
-    acheteur: "SDIS (976)"
-    type: "Travaux"
-    famille: "Marchés entre 90 k€ et seuils européens"
-    parution: "10 décembre 2026"
-    limite: "15 janvier 2027"
-    lien: "https://www.boamp.fr/pages/avis/?q=idweb:26-119527"
