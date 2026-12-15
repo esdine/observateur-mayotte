@@ -1,8 +1,8 @@
 # Genere par outils/maj_meteo.py - source Open-Meteo (donnees reelles)
-date_affichee: "Lundi 14 décembre 2026"
-tmin: 27
-tmax: 32
-ciel: "Bruine légère"
-vent_kmh: 12
-temp_mer: 31
-maj: "2026-12-14T20:58+0300"
+date_affichee: "Mercredi 16 décembre 2026"
+tmin: 24
+tmax: 30
+ciel: "Averses faibles"
+vent_kmh: 11
+temp_mer: 30
+maj: "2026-12-16T01:08+0300"
