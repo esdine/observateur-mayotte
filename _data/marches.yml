@@ -1,5 +1,12 @@
 # Genere par outils/maj_marches.py - source BOAMP (open data, licence ouverte)
 avis:
+  - objet: "Prestations d'assistance à la structuration de la fonction commande publique, à la définition des besoins, à la préparation, à la passati…"
+    acheteur: "Commune de Bandraboua"
+    type: "Services"
+    famille: "Marchés entre 90 k€ et seuils européens"
+    parution: "18 décembre 2026"
+    limite: "11 janvier 2027"
+    lien: "https://www.boamp.fr/pages/avis/?q=idweb:26-123171"
   - objet: "Accord cadre préparation et livraison de collations scolaires et ACM/ALSH Caisse des écoles de Mamoudzou"
     acheteur: "Ville de Mamoudzou (976)"
     type: "Services"
@@ -35,10 +42,3 @@ avis:
     parution: "17 décembre 2026"
     limite: "22 janvier 2027"
     lien: "https://www.boamp.fr/pages/avis/?q=idweb:26-121380"
-  - objet: "TRAVAUX DE CONSTRUCTION DE LA PMI DE PASSAMAINTY - RELANCE 2027"
-    acheteur: "Département de Mayotte"
-    type: "Travaux"
-    famille: "Marchés entre 90 k€ et seuils européens"
-    parution: "17 décembre 2026"
-    limite: "29 janvier 2027"
-    lien: "https://www.boamp.fr/pages/avis/?q=idweb:26-122146"
