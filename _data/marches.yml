@@ -1,5 +1,12 @@
 # Genere par outils/maj_marches.py - source BOAMP (open data, licence ouverte)
 avis:
+  - objet: "Accord-cadre relatif à l’enlèvement et le traitement de déchets non dangereux"
+    acheteur: "EPPCM - Établissement Public du Port de Commerce de Mayotte (976)"
+    type: "Services"
+    famille: "Marchés entre 90 k€ et seuils européens"
+    parution: "19 décembre 2026"
+    limite: "19 janvier 2027"
+    lien: "https://www.boamp.fr/pages/avis/?q=idweb:26-123233"
   - objet: "Prestations d'assistance à la structuration de la fonction commande publique, à la définition des besoins, à la préparation, à la passati…"
     acheteur: "Commune de Bandraboua"
     type: "Services"
@@ -35,10 +42,3 @@ avis:
     parution: "17 décembre 2026"
     limite: "19 janvier 2027"
     lien: "https://www.boamp.fr/pages/avis/?q=idweb:26-120528"
-  - objet: "MISSIONS D’ASSISTANCE A MAITRISE D’OUVRAGE POUR LA REALISATION D’OPERATIONS DE CONSTRUCTIONS NEUVES OU DE REHABILITATION DU PATRIMOINE BA…"
-    acheteur: "Ville de Mamoudzou (976)"
-    type: "Services"
-    famille: "Marchés européens"
-    parution: "17 décembre 2026"
-    limite: "22 janvier 2027"
-    lien: "https://www.boamp.fr/pages/avis/?q=idweb:26-121380"
