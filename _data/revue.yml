@@ -14,14 +14,14 @@ sources:
   - nom: "Le Journal de Mayotte"
     site: "https://lejournaldemayotte.yt/"
     titres:
+      - titre: "Concours d'enseignants : plus de candidatures pour les écoles de Mayotte, moins pour le Capes local"
+        lien: "https://lejournaldemayotte.yt/articles/concours-d-enseignants-plus-de-candidatures-pour-les-ecoles-de-mayotte-moins-pour-le-capes-local"
       - titre: "Usine de dessalement d’Ironi Bé : feu vert du tribunal après régularisation environnementale"
         lien: "https://lejournaldemayotte.yt/articles/usine-de-dessalement-dironi-be-feu-vert-du-tribunal-apres-regularisation-environnementale"
       - titre: "Protection de l'enfance : le Département veut créer deux maisons de 60 places chacune"
         lien: "https://lejournaldemayotte.yt/articles/protection-de-l-enfance-le-departement-veut-creer-deux-maisons-de-60-places-chacune"
       - titre: "Débat sur Mayotte : Mansour Kamardine interpelle Fabien Roussel après ses propos sur l’archipel"
         lien: "https://lejournaldemayotte.yt/articles/debat-sur-mayotte-mansour-kamardine-interpelle-fabien-roussel-apres-ses-propos-sur-larchipel"
-      - titre: "Mayotte, une économie sous perfusion extérieure face à un déficit commercial record"
-        lien: "https://lejournaldemayotte.yt/articles/mayotte-une-economie-sous-perfusion-exterieure-face-a-un-deficit-commercial-record"
   - nom: "L'Info Kwezi"
     site: "https://www.linfokwezi.fr/"
     titres:

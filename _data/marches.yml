@@ -1,5 +1,12 @@
 # Genere par outils/maj_marches.py - source BOAMP (open data, licence ouverte)
 avis:
+  - objet: "service réseau dans les territoires d’outre-mer français au profit du RIE"
+    acheteur: "SPM-DSAF"
+    type: "Services"
+    famille: "Marchés européens"
+    parution: "25 décembre 2026"
+    limite: "15 janvier 2027"
+    lien: "https://www.boamp.fr/pages/avis/?q=idweb:26-124686"
   - objet: "transport maritime d'étrangers en situation irrégulière"
     acheteur: "satpn 976"
     type: "Services"
@@ -35,10 +42,3 @@ avis:
     parution: "23 décembre 2026"
     limite: "29 janvier 2027"
     lien: "https://www.boamp.fr/pages/avis/?q=idweb:26-123765"
-  - objet: "REALISATION DE L’ETUDE DE DANGER DU BARRAGE DE DZOUMOGNE"
-    acheteur: "Les Eaux de Mayotte (976)"
-    type: "Services"
-    famille: "Marchés <90 k€ (MAPA)"
-    parution: "22 décembre 2026"
-    limite: "15 janvier 2027"
-    lien: "https://www.boamp.fr/pages/avis/?q=idweb:26-123781"
