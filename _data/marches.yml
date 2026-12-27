@@ -1,5 +1,12 @@
 # Genere par outils/maj_marches.py - source BOAMP (open data, licence ouverte)
 avis:
+  - objet: "Accord-cadre Travaux d'entretien et de rénovation pour le SDIS de Mayotte _ Relance"
+    acheteur: "SDIS (976)"
+    type: "Travaux"
+    famille: "Marchés européens"
+    parution: "26 décembre 2026"
+    limite: "20 janvier 2027"
+    lien: "https://www.boamp.fr/pages/avis/?q=idweb:26-124832"
   - objet: "service réseau dans les territoires d’outre-mer français au profit du RIE"
     acheteur: "SPM-DSAF"
     type: "Services"
@@ -35,10 +42,3 @@ avis:
     parution: "23 décembre 2026"
     limite: "25 janvier 2027"
     lien: "https://www.boamp.fr/pages/avis/?q=idweb:26-123973"
-  - objet: "Acquisition de véhicules neufs et engin de TP pour les services de la Commune de Bandraboua"
-    acheteur: "Commune de Bandraboua"
-    type: "Fournitures"
-    famille: "Marchés européens"
-    parution: "23 décembre 2026"
-    limite: "29 janvier 2027"
-    lien: "https://www.boamp.fr/pages/avis/?q=idweb:26-123765"
