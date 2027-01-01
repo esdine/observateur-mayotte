@@ -1,5 +1,12 @@
 # Genere par outils/maj_marches.py - source BOAMP (open data, licence ouverte)
 avis:
+  - objet: "Requalification des allées piétonnes à Tsoundzou 2 (relance)"
+    acheteur: "Ville de Mamoudzou (976)"
+    type: "Travaux"
+    famille: "Marchés entre 90 k€ et seuils européens"
+    parution: "31 décembre 2026"
+    limite: "20 janvier 2027"
+    lien: "https://www.boamp.fr/pages/avis/?q=idweb:26-125941"
   - objet: "Travaux d’aménagement des bureaux de l’EPRD – Immeuble Singuizou et reprise de sol à Cavani"
     acheteur: "EPRD - Établissement Public de Reconstruction et de Développement de Mayotte (976)"
     type: "Travaux"
@@ -35,10 +42,3 @@ avis:
     parution: "30 décembre 2026"
     limite: "5 février 2027"
     lien: "https://www.boamp.fr/pages/avis/?q=idweb:26-125491"
-  - objet: "AC à bons de commande multi attributaires: FOURNITURE LIVRAISON MONTAGE ET INSTALLATION SUR SITE DE MOBILIER SCOLAIRE PEDAGOGIQUE DE BURE…"
-    acheteur: "Ville de Koungou (976)"
-    type: "Fournitures"
-    famille: "Marchés entre 90 k€ et seuils européens"
-    parution: "30 décembre 2026"
-    limite: "22 janvier 2027"
-    lien: "https://www.boamp.fr/pages/avis/?q=idweb:26-125645"
