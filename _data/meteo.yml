@@ -1,8 +1,8 @@
 # Genere par outils/maj_meteo.py - source Open-Meteo (donnees reelles)
-date_affichee: "Vendredi 1ᵉʳ janvier 2027"
+date_affichee: "Samedi 2 janvier 2027"
 tmin: 27
-tmax: 31
-ciel: "Bruine"
-vent_kmh: 10
+tmax: 32
+ciel: "Bruine légère"
+vent_kmh: 14
 temp_mer: 31
-maj: "2027-01-01T13:12+0300"
+maj: "2027-01-02T12:35+0300"

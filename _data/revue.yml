@@ -14,14 +14,14 @@ sources:
   - nom: "Le Journal de Mayotte"
     site: "https://lejournaldemayotte.yt/"
     titres:
+      - titre: "Comores : un naufrage signalé au large d’Anjouan, 58 personnes pourraient manquer à l’appel"
+        lien: "https://lejournaldemayotte.yt/articles/comores-un-naufrage-signale-au-large-danjouan-58-personnes-pourraient-manquer-a-lappel"
       - titre: "Réveillon de la Saint-Sylvestre : les consignes de sécurité rappelées à Mayotte"
         lien: "https://lejournaldemayotte.yt/articles/reveillon-de-la-saint-sylvestre-les-consignes-de-securite-rappelees-a-mayotte"
       - titre: "Restrictions d’usage de l’eau du robinet pour les enfants de moins de 4 ans dans le centre et le sud de Mayotte"
         lien: "https://lejournaldemayotte.yt/articles/restrictions-dusage-de-leau-du-robinet-pour-les-enfants-de-moins-de-4-ans-dans-le-centre-et-le-sud-de-mayotte"
       - titre: "« Labattoir a soif ! » : des habitants bloquent la mairie pour réclamer de l’eau"
         lien: "https://lejournaldemayotte.yt/articles/labattoir-a-soif-des-habitants-bloquent-la-mairie-pour-reclamer-de-leau"
-      - titre: "Réveillon de la Saint-Sylvestre à Mayotte : comment faire la fête en toute sécurité ?"
-        lien: "https://lejournaldemayotte.yt/articles/reveillon-de-la-saint-sylvestre-a-mayotte-comment-faire-la-fete-en-toute-securite"
   - nom: "L'Info Kwezi"
     site: "https://www.linfokwezi.fr/"
     titres:
